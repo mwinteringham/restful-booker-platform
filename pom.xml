@@ -17,6 +17,7 @@
         <module>branding</module>
         <module>message</module>
         <module>assets</module>
+        <module>aeta</module>
     </modules>
 
     <build>
